@@ -1,0 +1,10 @@
+[
+  {
+    "id": "x",
+    "name": "example",
+    "delivery_info": "example",
+    "delivery_info_style": "default",
+    "logo_url": "https://example.com/logos/metro.png",
+    "external_url": "https://example.com"
+  }
+]
